@@ -1,0 +1,19 @@
+# Публикуемый набор Taskline 1.0. Новые файлы добавляются явно.
+# Остальное остаётся локальным: прототипы, рабочие документы,
+# дизайн-референсы, временные файлы и метаданные macOS.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/assets/
+/assets/*
+!/assets/app.js
+!/assets/data.js
+!/assets/styles.css
+!/docs/
+/docs/*
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/taskline-desktop.png
+!/docs/screenshots/taskline-mobile.png
